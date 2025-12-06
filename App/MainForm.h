@@ -1,6 +1,7 @@
 #pragma once
+#using "..\Logic\x64\Debug\Logic.dll"
 
-#include "..\Logic\Calculator.h"
+
 
 namespace App {
 
@@ -58,8 +59,8 @@ namespace App {
             this->lblOp = (gcnew System::Windows::Forms::Label());
 			this->btnCalc = (gcnew System::Windows::Forms::Button());
 			
-			((System::ComponentModel::ISupportInitialize)(this->numA))->BeginInit();
-			((System::ComponentModel::ISupportInitialize)(this->numB))->BeginInit();
+			((System::ComponentModel::ISupportInitialize^)(this->numA))->BeginInit();
+			((System::ComponentModel::ISupportInitialize^)(this->numB))->BeginInit();
 			this->SuspendLayout();
 			
 			// 
@@ -156,8 +157,8 @@ namespace App {
 			this->Controls->Add(this->logList);
 			this->Name = L"MainForm";
 			this->Text = L"Calculator CPP .NET";
-			((System::ComponentModel::ISupportInitialize)(this->numA))->EndInit();
-			((System::ComponentModel::ISupportInitialize)(this->numB))->EndInit();
+			((System::ComponentModel::ISupportInitialize^)(this->numA))->EndInit();
+			((System::ComponentModel::ISupportInitialize^)(this->numB))->EndInit();
 			this->ResumeLayout(false);
 			this->PerformLayout();
 

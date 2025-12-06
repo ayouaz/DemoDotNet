@@ -1,0 +1,52 @@
+Version MSBuild 17.14.10+8b8e13593 pour .NET Framework
+La génération a démarré 06/12/2025 10:25:42 PM.
+
+Projet "C:\PythonProjects\DemoDotNet\App\App.vcxproj" sur le nœud 1 (cibles par défaut).
+Le projet "C:\PythonProjects\DemoDotNet\App\App.vcxproj" (1) génère "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" (2) sur le nœud 1 (cibles par défaut).
+PrepareForBuild:
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+InitializeBuildStatus:
+  Création de "Logic\x64\Debug\Logic.tlog\unsuccessfulbuild", car "AlwaysCreate" a été spécifié.
+  Mise à jour de l'horodatage "Logic\x64\Debug\Logic.tlog\unsuccessfulbuild".
+GenerateTargetFrameworkMonikerAttribute:
+La cible est ignorée "GenerateTargetFrameworkMonikerAttribute", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+ClCompile:
+  Toutes les sorties sont à jour.
+Link:
+  Toutes les sorties sont à jour.
+  Logic.vcxproj -> C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll
+MetaGen:
+La cible est ignorée "MetaGen", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+FinalizeBuildStatus:
+  Suppression du fichier "Logic\x64\Debug\Logic.tlog\unsuccessfulbuild".
+  Mise à jour de l'horodatage "Logic\x64\Debug\Logic.tlog\Logic.lastbuildstate".
+Génération du projet "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" terminée (cibles par défaut).
+PrepareForBuild:
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+InitializeBuildStatus:
+  Mise à jour de l'horodatage "App\x64\Debug\App.tlog\unsuccessfulbuild".
+GenerateTargetFrameworkMonikerAttribute:
+La cible est ignorée "GenerateTargetFrameworkMonikerAttribute", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\\" /AI"C:\Program Files (x86)\Windows Kits\10\References" /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\\" /Zi /clr /nologo /W1 /WX- /diagnostics:column /Od /D _UNICODE /D UNICODE /EHa /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"App\x64\Debug\\" /Fd"App\x64\Debug\vc143.pdb" /external:W1 /TP /FUC:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Drawing.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Windows.Forms.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /FC /errorReport:queue /clr:nostdlib Program.cpp
+  Program.cpp
+Link:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\PythonProjects\DemoDotNet\App\x64\Debug\App.exe" /INCREMENTAL /ILK:"App\x64\Debug\App.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"C:\PythonProjects\DemoDotNet\App\x64\Debug\App.pdb" /ASSEMBLYDEBUG /TLBID:1 /DYNAMICBASE /FIXED:NO /NXCOMPAT /MACHINE:X64 App\x64\Debug\Program.obj
+  "App\x64\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.obj"
+  Program.obj : module MSIL détecté ; liens incrémentiels désactivés pour MSIL ; édition de liens complète en cours
+  App.vcxproj -> C:\PythonProjects\DemoDotNet\App\x64\Debug\App.exe
+_CopyFilesMarkedCopyLocal:
+  Copie du fichier de "C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll" vers "C:\PythonProjects\DemoDotNet\App\x64\Debug\Logic.dll".
+  Copie du fichier de "C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.pdb" vers "C:\PythonProjects\DemoDotNet\App\x64\Debug\Logic.pdb".
+  Création de "C:\PythonProjects\DemoDotNet\App\App\x64\Debug\App.vcxproj.Up2Date", car "AlwaysCreate" a été spécifié.
+  Mise à jour de l'horodatage "C:\PythonProjects\DemoDotNet\App\App\x64\Debug\App.vcxproj.Up2Date".
+FinalizeBuildStatus:
+  Suppression du fichier "App\x64\Debug\App.tlog\unsuccessfulbuild".
+  Mise à jour de l'horodatage "App\x64\Debug\App.tlog\App.lastbuildstate".
+Génération du projet "C:\PythonProjects\DemoDotNet\App\App.vcxproj" terminée (cibles par défaut).
+
+La génération a réussi.
+    0 Avertissement(s)
+    0 Erreur(s)
+
+Temps écoulé 00:00:00.84

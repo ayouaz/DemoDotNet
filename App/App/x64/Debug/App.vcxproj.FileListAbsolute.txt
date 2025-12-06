@@ -1,0 +1,4 @@
+C:\PythonProjects\DemoDotNet\App\x64\Debug\Logic.dll
+C:\PythonProjects\DemoDotNet\App\x64\Debug\Logic.pdb
+C:\PythonProjects\DemoDotNet\App\App\x64\Debug\App.vcxproj.AssemblyReference.cache
+C:\PythonProjects\DemoDotNet\App\App\x64\Debug\App.vcxproj.Up2Date

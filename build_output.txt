@@ -1,0 +1,84 @@
+Version MSBuild 17.14.10+8b8e13593 pour .NET Framework
+La génération a démarré 06/12/2025 10:22:35 PM.
+
+Projet "C:\PythonProjects\DemoDotNet\Calculator.sln" sur le nœud 1 (cibles par défaut).
+ValidateSolutionConfiguration:
+  Génération de la configuration de solution "Debug|x64".
+Le projet "C:\PythonProjects\DemoDotNet\Calculator.sln" (1) génère "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" (2) sur le nœud 1 (cibles par défaut).
+PrepareForBuild:
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+InitializeBuildStatus:
+  Création de "x64\Debug\Logic.tlog\unsuccessfulbuild", car "AlwaysCreate" a été spécifié.
+  Mise à jour de l'horodatage "x64\Debug\Logic.tlog\unsuccessfulbuild".
+GenerateTargetFrameworkMonikerAttribute:
+La cible est ignorée "GenerateTargetFrameworkMonikerAttribute", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+ClCompile:
+  Toutes les sorties sont à jour.
+Link:
+  Toutes les sorties sont à jour.
+  Logic.vcxproj -> C:\PythonProjects\DemoDotNet\x64\Debug\Logic.dll
+MetaGen:
+La cible est ignorée "MetaGen", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+FinalizeBuildStatus:
+  Suppression du fichier "x64\Debug\Logic.tlog\unsuccessfulbuild".
+  Mise à jour de l'horodatage "x64\Debug\Logic.tlog\Logic.lastbuildstate".
+Génération du projet "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" terminée (cibles par défaut).
+Le projet "C:\PythonProjects\DemoDotNet\Calculator.sln" (1) génère "C:\PythonProjects\DemoDotNet\App\App.vcxproj" (3) sur le nœud 1 (cibles par défaut).
+PrepareForBuild:
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+InitializeBuildStatus:
+  Mise à jour de l'horodatage "x64\Debug\App.tlog\unsuccessfulbuild".
+GenerateTargetFrameworkMonikerAttribute:
+La cible est ignorée "GenerateTargetFrameworkMonikerAttribute", car tous les fichiers de sortie sont à jour par rapport aux fichiers d'entrée.
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\\" /AI"C:\Program Files (x86)\Windows Kits\10\References" /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\\" /Zi /clr /nologo /W1 /WX- /diagnostics:column /Od /D _UNICODE /D UNICODE /EHa /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W1 /TP /FUC:\PythonProjects\DemoDotNet\x64\Debug\Logic.dll /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Drawing.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Windows.Forms.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /FC /errorReport:queue /clr:nostdlib Program.cpp
+  Program.cpp
+C:\PythonProjects\DemoDotNet\Logic\Calculator.h(4,22): error C2011: 'Logic::Calculator' : redéfinition du type 'class' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(20,39): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(61,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(62,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(159,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(160,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(176,14): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(179,26): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+C:\PythonProjects\DemoDotNet\App\MainForm.h(182,26): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+  
+Génération du projet "C:\PythonProjects\DemoDotNet\App\App.vcxproj" terminée (cibles par défaut) -- ÉCHEC.
+Génération du projet "C:\PythonProjects\DemoDotNet\Calculator.sln" terminée (cibles par défaut) -- ÉCHEC.
+
+ÉCHEC de la build.
+
+"C:\PythonProjects\DemoDotNet\Calculator.sln" (cible par défaut) (1) ->
+"C:\PythonProjects\DemoDotNet\App\App.vcxproj" (cible par défaut) (3) ->
+(ClCompile cible) -> 
+  C:\PythonProjects\DemoDotNet\Logic\Calculator.h(4,22): error C2011: 'Logic::Calculator' : redéfinition du type 'class' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(20,39): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(61,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(62,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(159,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(160,1): error C3149: 'System::ComponentModel::ISupportInitialize' : impossible d'utiliser ce type ici sans '^' de niveau supérieur [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(176,14): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(179,26): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  C:\PythonProjects\DemoDotNet\App\MainForm.h(182,26): error C2027: utilisation du type non défini 'Logic::Calculator' [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+
+    0 Avertissement(s)
+    9 Erreur(s)
+
+Temps écoulé 00:00:00.52

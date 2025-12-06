@@ -1,0 +1,1 @@
+C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.vcxproj.AssemblyReference.cache
