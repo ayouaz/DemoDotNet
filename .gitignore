@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.pdb
+*.ipch
+*.aps
+*.opensdf
+*.sdf
+*.cache
+*.log
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Temp
+*.tmp
+*.tlog
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini

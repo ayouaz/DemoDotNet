@@ -1,0 +1,71 @@
+Version MSBuild 17.14.10+8b8e13593 pour .NET Framework
+La génération a démarré 06/12/2025 10:30:27 PM.
+
+Projet "C:\PythonProjects\DemoDotNet\Calculator.sln" sur le nœud 1 (cibles par défaut).
+ValidateSolutionConfiguration:
+  Génération de la configuration de solution "Release|x64".
+Le projet "C:\PythonProjects\DemoDotNet\Calculator.sln" (1) génère "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" (2) sur le nœud 1 (cibles par défaut).
+PrepareForBuild:
+  Création du répertoire "x64\Release\".
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+  Création du répertoire "C:\PythonProjects\DemoDotNet\x64\Release\".
+  Création du répertoire "x64\Release\Logic.tlog\".
+InitializeBuildStatus:
+  Création de "x64\Release\Logic.tlog\unsuccessfulbuild", car "AlwaysCreate" a été spécifié.
+  Mise à jour de l'horodatage "x64\Release\Logic.tlog\unsuccessfulbuild".
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\\" /AI"C:\Program Files (x86)\Windows Kits\10\References" /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\\" /Zi /clr /nologo /W1 /WX- /diagnostics:column /O2 /GL /D _WINDLL /D _UNICODE /D UNICODE /EHa /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"x64\Release\\" /Fd"x64\Release\vc143.pdb" /external:W1 /TP /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /FC /errorReport:queue /clr:nostdlib Calculator.cpp "x64\Release\.NETFramework,Version=v4.7.2.AssemblyAttributes.cpp"
+  Calculator.cpp
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Génération de code en cours...
+Link:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\PythonProjects\DemoDotNet\x64\Release\Logic.dll" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"C:\PythonProjects\DemoDotNet\x64\Release\Logic.pdb" /OPT:REF /OPT:ICF /LTCG:incremental /LTCGOUT:"x64\Release\Logic.iobj" /TLBID:1 /DYNAMICBASE /FIXED:NO /NXCOMPAT /MACHINE:X64 /DLL x64\Release\Calculator.obj
+  "x64\Release\.NETFramework,Version=v4.7.2.AssemblyAttributes.obj"
+  LINK : /LTCG spécifié mais aucune génération de code requise ; supprimez /LTCG de la ligne de commande de l'édition de liens pour améliorer les performances de l'éditeur de liens
+  Logic.vcxproj -> C:\PythonProjects\DemoDotNet\x64\Release\Logic.dll
+FinalizeBuildStatus:
+  Suppression du fichier "x64\Release\Logic.tlog\unsuccessfulbuild".
+  Mise à jour de l'horodatage "x64\Release\Logic.tlog\Logic.lastbuildstate".
+Génération du projet "C:\PythonProjects\DemoDotNet\Logic\Logic.vcxproj" terminée (cibles par défaut).
+Le projet "C:\PythonProjects\DemoDotNet\Calculator.sln" (1) génère "C:\PythonProjects\DemoDotNet\App\App.vcxproj" (3) sur le nœud 1 (cibles par défaut).
+PrepareForBuild:
+  Création du répertoire "x64\Release\".
+  La sortie structurée est activée. La mise en forme du compilateur diagnostics reflète la hiérarchie des erreurs. Pour plus d’informations, consultez https://aka.ms/cpp/structured-output.
+  Création du répertoire "x64\Release\App.tlog\".
+InitializeBuildStatus:
+  Création de "x64\Release\App.tlog\unsuccessfulbuild", car "AlwaysCreate" a été spécifié.
+  Mise à jour de l'horodatage "x64\Release\App.tlog\unsuccessfulbuild".
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\\" /AI"C:\Program Files (x86)\Windows Kits\10\References" /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\\" /Zi /clr /nologo /W1 /WX- /diagnostics:column /O2 /D _UNICODE /D UNICODE /EHa /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"x64\Release\\" /Fd"x64\Release\vc143.pdb" /external:W1 /TP /FUC:\PythonProjects\DemoDotNet\x64\Release\Logic.dll /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Drawing.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Windows.Forms.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /FC /errorReport:queue /clr:nostdlib Program.cpp "x64\Release\.NETFramework,Version=v4.7.2.AssemblyAttributes.cpp"
+  Program.cpp
+C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll(1,1): warning C4945: 'Calculator' : impossible d'importer le symbole de 'C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll', car 'Logic::Calculator' a déjà été importé d'un autre assembly ('C:\PythonProjects\DemoDotNet\x64\Release\Logic.dll') [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+  (compiler le fichier source 'Program.cpp')
+      C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll(1,1):
+      le type vu en premier est utilisé ; réorganisez les assemblys importés pour utiliser le type en cours
+      C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll(1,1):
+      Ce diagnostic s'est produit lors de l'importation du type 'Logic.Calculator' de l'assembly 'Logic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'.
+  
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Génération de code en cours...
+Link:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\PythonProjects\DemoDotNet\x64\Release\App.exe" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"C:\PythonProjects\DemoDotNet\x64\Release\App.pdb" /TLBID:1 /DYNAMICBASE /FIXED:NO /NXCOMPAT /MACHINE:X64 x64\Release\Program.obj
+  "x64\Release\.NETFramework,Version=v4.7.2.AssemblyAttributes.obj"
+  Program.obj : module MSIL détecté ; liens incrémentiels désactivés pour MSIL ; édition de liens complète en cours
+  App.vcxproj -> C:\PythonProjects\DemoDotNet\x64\Release\App.exe
+FinalizeBuildStatus:
+  Suppression du fichier "x64\Release\App.tlog\unsuccessfulbuild".
+  Mise à jour de l'horodatage "x64\Release\App.tlog\App.lastbuildstate".
+Génération du projet "C:\PythonProjects\DemoDotNet\App\App.vcxproj" terminée (cibles par défaut).
+Génération du projet "C:\PythonProjects\DemoDotNet\Calculator.sln" terminée (cibles par défaut).
+
+La génération a réussi.
+
+"C:\PythonProjects\DemoDotNet\Calculator.sln" (cible par défaut) (1) ->
+"C:\PythonProjects\DemoDotNet\App\App.vcxproj" (cible par défaut) (3) ->
+(ClCompile cible) -> 
+  C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll(1,1): warning C4945: 'Calculator' : impossible d'importer le symbole de 'C:\PythonProjects\DemoDotNet\Logic\x64\Debug\Logic.dll', car 'Logic::Calculator' a déjà été importé d'un autre assembly ('C:\PythonProjects\DemoDotNet\x64\Release\Logic.dll') [C:\PythonProjects\DemoDotNet\App\App.vcxproj]
+
+    1 Avertissement(s)
+    0 Erreur(s)
+
+Temps écoulé 00:00:01.30
